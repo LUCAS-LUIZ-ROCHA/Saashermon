@@ -1,0 +1,17 @@
+C:\Users\lucas\producao\saashermon\RegularizaImoveis.Application\bin\Debug\net10.0\RegularizaImoveis.Application.deps.json
+C:\Users\lucas\producao\saashermon\RegularizaImoveis.Application\bin\Debug\net10.0\RegularizaImoveis.Application.dll
+C:\Users\lucas\producao\saashermon\RegularizaImoveis.Application\bin\Debug\net10.0\RegularizaImoveis.Application.pdb
+C:\Users\lucas\producao\saashermon\RegularizaImoveis.Application\bin\Debug\net10.0\RegularizaImoveis.Domain.dll
+C:\Users\lucas\producao\saashermon\RegularizaImoveis.Application\bin\Debug\net10.0\RegularizaImoveis.Infrastructure.dll
+C:\Users\lucas\producao\saashermon\RegularizaImoveis.Application\bin\Debug\net10.0\RegularizaImoveis.Domain.pdb
+C:\Users\lucas\producao\saashermon\RegularizaImoveis.Application\bin\Debug\net10.0\RegularizaImoveis.Infrastructure.pdb
+C:\Users\lucas\producao\saashermon\RegularizaImoveis.Application\obj\Debug\net10.0\RegularizaImoveis.Application.csproj.AssemblyReference.cache
+C:\Users\lucas\producao\saashermon\RegularizaImoveis.Application\obj\Debug\net10.0\RegularizaImoveis.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lucas\producao\saashermon\RegularizaImoveis.Application\obj\Debug\net10.0\RegularizaImoveis.Application.AssemblyInfoInputs.cache
+C:\Users\lucas\producao\saashermon\RegularizaImoveis.Application\obj\Debug\net10.0\RegularizaImoveis.Application.AssemblyInfo.cs
+C:\Users\lucas\producao\saashermon\RegularizaImoveis.Application\obj\Debug\net10.0\RegularizaImoveis.Application.csproj.CoreCompileInputs.cache
+C:\Users\lucas\producao\saashermon\RegularizaImoveis.Application\obj\Debug\net10.0\Regulari.E93BCE44.Up2Date
+C:\Users\lucas\producao\saashermon\RegularizaImoveis.Application\obj\Debug\net10.0\RegularizaImoveis.Application.dll
+C:\Users\lucas\producao\saashermon\RegularizaImoveis.Application\obj\Debug\net10.0\refint\RegularizaImoveis.Application.dll
+C:\Users\lucas\producao\saashermon\RegularizaImoveis.Application\obj\Debug\net10.0\RegularizaImoveis.Application.pdb
+C:\Users\lucas\producao\saashermon\RegularizaImoveis.Application\obj\Debug\net10.0\ref\RegularizaImoveis.Application.dll

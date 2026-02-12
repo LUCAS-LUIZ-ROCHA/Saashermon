@@ -1,0 +1,15 @@
+C:\Users\lucas\producao\saashermon\RegularizaImoveis.Infrastructure\bin\Debug\net10.0\RegularizaImoveis.Infrastructure.deps.json
+C:\Users\lucas\producao\saashermon\RegularizaImoveis.Infrastructure\bin\Debug\net10.0\RegularizaImoveis.Infrastructure.dll
+C:\Users\lucas\producao\saashermon\RegularizaImoveis.Infrastructure\bin\Debug\net10.0\RegularizaImoveis.Infrastructure.pdb
+C:\Users\lucas\producao\saashermon\RegularizaImoveis.Infrastructure\bin\Debug\net10.0\RegularizaImoveis.Domain.dll
+C:\Users\lucas\producao\saashermon\RegularizaImoveis.Infrastructure\bin\Debug\net10.0\RegularizaImoveis.Domain.pdb
+C:\Users\lucas\producao\saashermon\RegularizaImoveis.Infrastructure\obj\Debug\net10.0\RegularizaImoveis.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\lucas\producao\saashermon\RegularizaImoveis.Infrastructure\obj\Debug\net10.0\RegularizaImoveis.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lucas\producao\saashermon\RegularizaImoveis.Infrastructure\obj\Debug\net10.0\RegularizaImoveis.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\lucas\producao\saashermon\RegularizaImoveis.Infrastructure\obj\Debug\net10.0\RegularizaImoveis.Infrastructure.AssemblyInfo.cs
+C:\Users\lucas\producao\saashermon\RegularizaImoveis.Infrastructure\obj\Debug\net10.0\RegularizaImoveis.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\lucas\producao\saashermon\RegularizaImoveis.Infrastructure\obj\Debug\net10.0\Regulari.AC7372CF.Up2Date
+C:\Users\lucas\producao\saashermon\RegularizaImoveis.Infrastructure\obj\Debug\net10.0\RegularizaImoveis.Infrastructure.dll
+C:\Users\lucas\producao\saashermon\RegularizaImoveis.Infrastructure\obj\Debug\net10.0\refint\RegularizaImoveis.Infrastructure.dll
+C:\Users\lucas\producao\saashermon\RegularizaImoveis.Infrastructure\obj\Debug\net10.0\RegularizaImoveis.Infrastructure.pdb
+C:\Users\lucas\producao\saashermon\RegularizaImoveis.Infrastructure\obj\Debug\net10.0\ref\RegularizaImoveis.Infrastructure.dll

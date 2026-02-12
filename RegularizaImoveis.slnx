@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="RegularizaImoveis.Api/RegularizaImoveis.Api.csproj" />
+  <Project Path="RegularizaImoveis.Application/RegularizaImoveis.Application.csproj" />
+  <Project Path="RegularizaImoveis.Domain/RegularizaImoveis.Domain.csproj" />
+  <Project Path="RegularizaImoveis.Infrastructure/RegularizaImoveis.Infrastructure.csproj" />
+</Solution>
